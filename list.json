@@ -1068,13 +1068,15 @@
     },
     "bastyon_s75": {
       "hooked": true,
-      "archived": false,
+      "archived": [
+        "ar01"
+      ],
       "list": [
         {
           "host": "peertube3502.pocketnet.app",
           "ip": "185.148.146.11",
           "upload": false,
-          "online": true
+          "online": false
         }
       ]
     },
