@@ -820,13 +820,15 @@
     },
     "bastyon_s56": {
       "hooked": true,
-      "archived": false,
+      "archived": [
+        "ar01"
+      ],
       "list": [
         {
           "host": "peertube331.pocketnet.app",
           "ip": "185.141.60.118",
           "upload": false,
-          "online": true
+          "online": false
         }
       ]
     },
