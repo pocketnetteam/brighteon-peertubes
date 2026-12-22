@@ -8,7 +8,7 @@
     },
     "bastyon_ar02": {
       "hooked": true,
-      "host": "peertube601.pocketnet.app",
+      "host": "peertube602.pocketnet.app",
       "upload": false,
       "archiveDouble": true
     },
@@ -902,13 +902,15 @@
     },
     "bastyon_s62": {
       "hooked": true,
-      "archived": false,
+      "archived": [
+        "bastyon_ar02"
+      ],
       "list": [
         {
           "host": "peertube601.pocketnet.app",
-          "ip": "185.148.147.143",
+          "ip": "185.148.147.59",
           "upload": false,
-          "online": true
+          "online": false
         }
       ]
     },
@@ -1081,6 +1083,18 @@
           "ip": "185.148.146.11",
           "upload": false,
           "online": false
+        }
+      ]
+    },
+    "bastyon_s76": {
+      "hooked": true,
+      "archived": false,
+      "list": [
+        {
+          "host": "peertube602.pocketnet.app",
+          "ip": "185.148.147.59",
+          "upload": false,
+          "online": true
         }
       ]
     },
