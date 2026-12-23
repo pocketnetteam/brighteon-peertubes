@@ -9,6 +9,8 @@ on:
 jobs:
   update-ip:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout repository
@@ -28,11 +30,12 @@ jobs:
         run: node sync-dns.js
 
       - name: Commit list updates
+        env:
+          PR_BRANCH: ${{ github.event.pull_request.head.ref }}
         run: |
           git config --local user.email "support@pocketnet.app"
           git config --local user.name "pocketnetteam"
-          PR_BRANCH="${{ github.event.pull_request.head.ref }}"
-          git checkout $PR_BRANCH
+          git checkout -- "$PR_BRANCH" 2>/dev/null || git checkout "$PR_BRANCH"
           git add list.json
           git commit -m "Update IP addresses"
-          git push origin $PR_BRANCH
+          git push origin -- "$PR_BRANCH"
